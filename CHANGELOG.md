@@ -2,13 +2,17 @@
 
 Builds of a personal, unofficial project. No builds are published.
 
-## 1.0.0 (build 20)
+## 1.0.0 (build 21)
+- iPhone support checked: the game window no longer asks iPhones for upside-down portrait.
+- The left stick follows your finger: drag past the ring and the whole stick moves along.
+
+Known issues: see the "Known issues" section of the README.
+
+## Build 20
 - App is named "Halo Reach" with a new icon; version 1.0.0.
 - Floating left stick: touch anywhere on the free left side and the stick centres under your finger.
-- Rotation: the game window is kept in front after turning from portrait to landscape. Before, it could lose touches and keep the wrong size.
-- Resolution choices are labelled by speed (720p, 1440p slow, 4K very slow). Above 720p, the first start compiles all shaders again, which can take minutes on a black screen.
-
-Known issues in 1.0.0: see the "Known issues" section of the README.
+- Rotation: tried keeping the game window in front after turning from portrait to landscape. Rotation is still buggy (see Known issues).
+- Resolution choices are relabelled. Only 720p boots so far.
 
 ## Build 19
 - No more one-second freezes in new areas. New pipelines compile in the background and the frame no longer waits for them.

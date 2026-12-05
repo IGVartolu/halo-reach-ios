@@ -1,4 +1,4 @@
-# Halo Reach on iPad: a native port, built on static recompilation
+# Halo Reach iOS: a native port for iPhone and iPad, built on static recompilation
 
 An unofficial, personal project: Halo Reach (Xbox 360) running natively on iPadOS and iOS on Apple silicon. It isn't emulated. The game's PowerPC code was statically recompiled to ARM64 ahead of time, and its Xbox 360 graphics run through Vulkan on Metal.
 
@@ -6,13 +6,13 @@ An unofficial, personal project: Halo Reach (Xbox 360) running natively on iPadO
 
 ## What it does today
 
-- Boots the retail game and plays the campaign on an iPad (tested on an A20 Pro iPad).
+- Boots the retail game and plays the campaign on an iPad (tested on an A20 Pro iPad). The same app runs on iPhone, with its own controller layout (not tested on an iPhone yet).
 - Launcher with presets (look, balance, battery), resolution, 30 or 60 fps, MetalFX upscaling, and a water switch.
-- Touch controller: a floating left stick, look by dragging, an editable button layout, look speed up to 4×, and haptics. Game controllers (Xbox, PlayStation, MFi) work too.
+- Touch controller: a floating left stick that follows your finger, look by dragging, an editable button layout, look speed up to 4×, and haptics. Game controllers (Xbox, PlayStation, MFi) work too.
 - In-game settings panel (the gear) and a performance overlay: fps, frame time graph, GPU time per frame, CPU time per thread, memory and heat.
 - Portrait and landscape.
 
-Measured on the test iPad at 720p with MetalFX and the 60 fps setting: about 30 to 45 fps, and the iPad stays cool. Higher resolutions aren't practical yet.
+Measured on the test iPad at 720p with MetalFX and the 60 fps setting: about 30 to 45 fps, and the iPad stays cool. Only 720p boots for now.
 
 ## How it works
 
@@ -36,9 +36,9 @@ See [CHANGELOG.md](CHANGELOG.md) for build-by-build notes.
 - **Frame rate:** about 30 to 45 fps at the 60 fps setting. The GPU and the game's two main threads (game logic and rendering) are near their limit.
 - **Short hitches:** a few stutters of 100 to 225 ms during play. Their cause isn't known yet; they don't come from shader compiles.
 - **Late pop-in:** the first time something new is drawn, it can appear about a second late while its pipeline compiles in the background. Each pipeline is saved, so it happens only once.
-- **Higher resolutions:** above 720p, the first start compiles every shader again (minutes on a black screen), and the game then runs far slower. 720p is the minimum the engine renders.
-- **Rotation:** turning from portrait to landscape during play could leave the picture the wrong size and the buttons unresponsive. A fix is in 1.0.0 but hasn't been confirmed on a device yet.
-- **New in 1.0.0, not yet tested on a device:** the floating left stick and the rotation fix.
+- **Only 720p boots:** 1440p and 4K stay on a black screen and don't start. 720p is also the lowest resolution the engine renders.
+- **Rotation is buggy:** turning between portrait and landscape during play can leave the picture the wrong size and the buttons unresponsive. Best to pick an orientation before starting the game.
+- **iPhone:** supported by the app but not tested on an iPhone yet. Phones with less memory may close the game.
 - **Leaving the game closes the app:** the runtime can't shut down and start the game again in the same process.
 - **No online play:** Xbox Live features aren't available.
 - **Startup log errors:** a few memory allocation errors appear while loading. The game runs normally after them.
