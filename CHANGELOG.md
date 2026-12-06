@@ -2,6 +2,11 @@
 
 Builds of a personal, unofficial project. No builds are published.
 
+## Next (built, not yet tested on the iPad)
+- **40 fps:** a third frame rate in the launcher, between 30 and 60 (experimental).
+- **Launcher in the Halo 3 port's style:** a full-screen menu with panels, a background picture of your choice and controller support. The old list stays available under Look > Launcher style.
+- **README:** memory use over a 19-minute session, and the five longest sessions so far (time played, frame rate, memory, how they ended).
+
 ## 1.1.0
 - **Rotation fixed:** the game now stays in landscape during play, as in the Halo 3 port. Turning the iPad upright no longer switches the game to portrait, and turning it back no longer leaves a stretched picture with oval buttons.
 - **New settings button and menu, as in Halo 3:** a gear at the top right opens a menu under it with Edit controls, Look speed, Button size, Button style (Clear or Xbox colours), Aim while firing, Invert look, Touch controls, Performance HUD and Reset control layout.
