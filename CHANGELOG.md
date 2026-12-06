@@ -2,6 +2,13 @@
 
 Builds of a personal, unofficial project. No builds are published.
 
+## 1.1.0
+- **Rotation fixed:** the game now stays in landscape during play, as in the Halo 3 port. Turning the iPad upright no longer switches the game to portrait, and turning it back no longer leaves a stretched picture with oval buttons.
+- **New settings button and menu, as in Halo 3:** a gear at the top right opens a menu under it with Edit controls, Look speed, Button size, Button style (Clear or Xbox colours), Aim while firing, Invert look, Touch controls, Performance HUD and Reset control layout.
+- **Multitasking works on the first swipe:** swiping up for the home screen or app switcher, or down for Control Center and notifications, no longer needs several tries during play (the game held back every screen edge).
+- **Cleaner launcher:** removed VSync (iOS only offers one present mode, so the switch never did anything), the resolution choice (only 720p boots), "Pause in the background" (the game always pauses there) and two technical info rows.
+- **Play session report:** 19 minutes 27 seconds on an A20 Pro iPad at the 30 fps setting averaged 29.5 fps (median 30) with no crash. The hitches came from first-time shader compiles, and the iPad stayed at "fair" heat or below. See "Measured" in the README.
+
 ## 1.0.0 (build 21)
 - iPhone support checked: the game window no longer asks iPhones for upside-down portrait.
 - The left stick follows your finger: drag past the ring and the whole stick moves along.
