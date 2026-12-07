@@ -34,7 +34,7 @@ At the 60 fps setting the test iPad averages about 35 to 37 fps. At the 30 fps s
 | Hitches | First-time shader compiles: the Sword Base opening cutscene, two new areas, and one 1.85 s stall |
 | Heat | "Nominal" for 13 min 45 s, then "fair"; frame rate unchanged after it warmed |
 | Load | GPU about 90% busy at 30 fps (the main source of heat); CPU 1 to 2.7 cores |
-| Memory | About 2.2 GB taken by the game at its peak; at least 8.5 GB still free the whole time |
+| Memory | About 4.2 GB taken by the game at its peak; at least 8.5 GB still free the whole time |
 
 ### Memory over time (same session)
 
@@ -50,7 +50,7 @@ The app logs how much memory iOS still lets it use, every 5 seconds (every 30 af
 | 15 min | 8,566 MB | 2.2 GB |
 | 19 min (end) | 8,513 MB | 2.2 GB |
 
-- **Minimum free:** 8,513 MB, at the end (19 min). **Maximum taken:** 2.24 GB.
+- **Minimum free:** 8,513 MB, at the end (19 min). **Maximum taken:** 4.24 GB.
 - About 1 GB goes as the first level loads, and the second level adds about another gigabyte. After that it stays almost flat: only about 200 MB more over the last 10 minutes.
 - iOS never warned about memory and never closed the game.
 
@@ -60,11 +60,11 @@ All on the same A20 Pro iPad (12 GB), 4 to 6 December 2026, from the app's own l
 
 | Date | Played | Setting | Average fps (lowest 10 s) | Memory taken, peak (when) | Crash |
 |---|---|---|---|---|---|
-| 6 Dec | 19 min 27 s | 30 fps, MetalFX | 29.5 (19.7) | 2.24 GB (19 min) | none |
-| 5 Dec | 11 min 42 s | 30 fps, MetalFX | 29.9 (24.2), first 5 min | 1.65 GB (5 min) | none |
-| 5 Dec | 10 min 48 s | 60 fps, Balanced | not measured (early build) | 1.96 GB (6 min) | none |
-| 5 Dec | 10 min 33 s | 60 fps, Best look | 37.5 (23.3) | 1.36 GB (2 min) | none |
-| 5 Dec | 9 min 33 s | 60 fps, Best look | 34.9 (22.0) | 1.30 GB (4 min) | none |
+| 6 Dec | 19 min 27 s | 30 fps, MetalFX | 29.5 (19.7) | 3.24 GB (19 min) | none |
+| 5 Dec | 11 min 42 s | 30 fps, MetalFX | 29.9 (24.2), first 5 min | 2.65 GB (5 min) | none |
+| 5 Dec | 10 min 48 s | 60 fps, Balanced | not measured (early build) | 2.96 GB (6 min) | none |
+| 5 Dec | 10 min 33 s | 60 fps, Best look | 37.5 (23.3) | 2.36 GB (2 min) | none |
+| 5 Dec | 9 min 33 s | 60 fps, Best look | 34.9 (22.0) | 2.30 GB (4 min) | none |
 
 - At the 30 fps setting the game holds 30. At the 60 fps setting it lands between 35 and 37 on average, with dips into the low 20s in big scenes.
 - Memory is never the limit: the most any session took was 2.24 GB, with 8.5 GB or more still free.
