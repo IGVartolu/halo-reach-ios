@@ -36,30 +36,14 @@ At the 60 fps setting the test iPad averages about 35 to 37 fps. At the 30 fps s
 | Load | GPU about 90% busy at 30 fps (the main source of heat); CPU 1 to 2.7 cores |
 | Memory | About 4.2 GB taken by the game at its peak; at least 8.5 GB still free the whole time |
 
-### Memory over time (same session)
-
-The app logs how much memory iOS still lets it use, every 5 seconds (every 30 after ten minutes). On this 12 GB iPad that is about 10.75 GB when the game starts. What the game takes is the drop from there.
-
-| Time played | Still free | Taken by the game |
-|---|---|---|
-| Start | 10,753 MB | 0 |
-| 1 min (level loaded) | 9,748 MB | 1.0 GB |
-| 5 min | 9,459 MB | 1.3 GB |
-| 8 min (second level) | 8,673 MB | 2.1 GB |
-| 10 min | 8,715 MB | 2.0 GB |
-| 15 min | 8,566 MB | 2.2 GB |
-| 19 min (end) | 8,513 MB | 2.2 GB |
-
-- **Minimum free:** 8,513 MB, at the end (19 min). **Maximum taken:** 4.24 GB.
-- About 1 GB goes as the first level loads, and the second level adds about another gigabyte. After that it stays almost flat: only about 200 MB more over the last 10 minutes.
-- iOS never warned about memory and never closed the game.
 
 ### The longest sessions so far
 
-All on the same A20 Pro iPad (12 GB), 4 to 6 December 2026, from the app's own logs. Frame rates come from the game log in 10-second windows; for some sessions it covers only part of the time played.
+All on the same A20 Pro iPad (12 GB), 4 to 7 December 2026, from the app's own logs. Frame rates come from the game log in 10-second windows; for some sessions it covers only part of the time played.
 
 | Date | Played | Setting | Average fps (lowest 10 s) | Memory taken, peak (when) | Crash |
 |---|---|---|---|---|---|
+| 7 Dec | 36 min 49 s | 40 fps, MetalFX | 36.2 (23) | 3.24 GB (30 min) | none |
 | 6 Dec | 19 min 27 s | 30 fps, MetalFX | 29.5 (19.7) | 3.24 GB (19 min) | none |
 | 5 Dec | 11 min 42 s | 30 fps, MetalFX | 29.9 (24.2), first 5 min | 2.65 GB (5 min) | none |
 | 5 Dec | 10 min 48 s | 60 fps, Balanced | not measured (early build) | 2.96 GB (6 min) | none |
@@ -90,7 +74,7 @@ See [CHANGELOG.md](CHANGELOG.md) for build-by-build notes.
 
 ## Next (built, not yet tested on the iPad)
 
-- **40 fps setting:** a third choice between the console's 30 and 60. Sessions at the 60 fps setting average 35 to 37, so 40 is closer to what the iPad really reaches, and it runs cooler than 60. On a 120 Hz screen every frame stays up for exactly 3 refreshes. At 40 fps the game logic also runs 40 times a second, scaled the same way as the upstream project's 60 fps mode. Experimental until it's been played.
+- **40 fps setting:** a third choice between the console's 30 and 60. Sessions at the 60 fps setting average 35 to 37, so 40 is closer to what the iPad really reaches, and it runs cooler than 60. On a 120 Hz screen every frame stays up for exactly 3 refreshes. At 40 fps the game logic also runs 40 times a second, scaled the same way as the upstream project's 60 fps mode. 
 - **Launcher in the Halo 3 port's style:** a full-screen menu (Play, Play style, Display, Controls, Performance, Game files, Look, Device), each item opening a panel. It has a background of your choice (Photos, or your own pictures in Files) and can be used with a controller. The old list stays available under Look > Launcher style.
 
 ## Known issues
@@ -107,3 +91,7 @@ See [CHANGELOG.md](CHANGELOG.md) for build-by-build notes.
 ## Status
 
 Work in progress, for personal use. No builds, game files or recompiled code are published, and none will be provided on request.
+
+## Screenshots 
+<img width="1158" height="756" alt="IMG_0819" src="https://github.com/user-attachments/assets/2c59bf94-887c-4e81-ba96-e9d3dc77c9bd" />
+<img width="1158" height="756" alt="IMG_0818" src="https://github.com/user-attachments/assets/4815755d-7453-4ed1-b6e0-dfbd9f99c7d6" />
